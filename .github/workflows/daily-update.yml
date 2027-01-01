@@ -17,10 +17,14 @@ concurrency:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
-  update-and-deploy:
+  update-and-build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.changes.outputs.changed }}
 
     steps:
       - name: Checkout repository
@@ -80,18 +84,21 @@ jobs:
           node-version: "20"
           cache: "npm"
 
+      - name: Configure GitHub Pages
+        if: steps.changes.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+
       - name: Build site
         if: steps.changes.outputs.changed == 'true'
         run: |
           npm ci
           npm run predeploy
 
-      - name: Deploy to GitHub Pages
+      - name: Upload GitHub Pages artifact
         if: steps.changes.outputs.changed == 'true'
-        uses: peaceiris/actions-gh-pages@v4
+        uses: actions/upload-pages-artifact@v3
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          path: ./dist
 
       - name: Upload download log
         if: always()
@@ -101,3 +108,15 @@ jobs:
           path: download_log.txt
           if-no-files-found: ignore
           retention-days: 14
+
+  deploy:
+    needs: update-and-build
+    if: needs.update-and-build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
