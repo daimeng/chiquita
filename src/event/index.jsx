@@ -78,7 +78,7 @@ export function MatchRow({ m, showPlayer }) {
   )
 }
 
-export function DoublesTournamentCard({ event_id, close, showPlayer }) {
+export function DoublesTournamentCard({ event_id, gender, close, showPlayer }) {
   const tourney = tournamentById.get(event_id)
   const [matches, setMatches] = useState([])
 
@@ -86,19 +86,27 @@ export function DoublesTournamentCard({ event_id, close, showPlayer }) {
     init_doubles.then((db) => {
       return db.getAllFromIndex('doubles', 'event_id', event_id)
     }).then((matches) => {
-      for (let i = matches.length - 1; i >= 0; i--) {
-        matches[i].rc = doubles_rating_changes.get(matches[i].id)
-        matches[i].end = Date.parse(tournamentById.get(matches[i].event_id).EndDateTime)
+      const filterGender = gender === 'MD' ? 'M' : gender === 'WD' ? 'W' : null
+      const filtered = gender
+        ? (filterGender
+          ? matches.filter(m => m.gender === filterGender)
+          : matches.filter(m => m.gender !== 'M' && m.gender !== 'W'))
+        : matches
+      for (let i = filtered.length - 1; i >= 0; i--) {
+        const m = filtered[i]
+        const discipline = gender || (m.gender === 'M' ? 'MD' : m.gender === 'W' ? 'WD' : 'X')
+        m.rc = doubles_rating_changes.get(`${m.id}:${discipline}`)
+        m.end = Date.parse(tournamentById.get(m.event_id).EndDateTime)
       }
-      matches.sort(sortStartStage)
-      setMatches(matches)
+      filtered.sort(sortStartStage)
+      setMatches(filtered)
     })
-  }, [event_id])
+  }, [event_id, gender])
 
   return (
     <div className="bracket-card card">
       <div className="card-header">
-        {`[${tourney.EndDate}]`} {tourney.EventName} (Doubles)
+        {`[${tourney.EndDate}]`} {tourney.EventName} ({gender || 'Doubles'})
         <div className="card-close" onClick={close}>x</div>
       </div>
       <div className="card-content">
@@ -112,8 +120,8 @@ export function DoublesTournamentCard({ event_id, close, showPlayer }) {
 
 export function DoublesMatchRow({ m, showPlayer }) {
   const scores = m.scores.split(',').map(x => x.split('-'))
-  const change1 = Math.round(m.rc.new_r1_1 - m.rc.r1_1)
-  const change2 = Math.round(m.rc.new_r2_1 - m.rc.r2_1)
+  const change1 = m.rc ? Math.round(m.rc.new_r1_1 - m.rc.r1_1) : 0
+  const change2 = m.rc ? Math.round(m.rc.new_r2_1 - m.rc.r2_1) : 0
 
   return (
     <div key={m.id} className="match-row event-match-row">
@@ -122,7 +130,7 @@ export function DoublesMatchRow({ m, showPlayer }) {
       </div>
       <div className={`match-rating-change ${change1 < 0 ? 'match-loss' : ''}`}>{change1}</div>
       <div className="match-ratings">
-        {Math.floor(m.rc.r1_1)}
+        {m.rc ? Math.floor(m.rc.r1_1) : ''}
       </div>
       <div className="match-opponent">
         <span className="player-link" data-playerid={m.a_id} onClick={showPlayer}>{playerById.get(m.a_id)?.name}</span>
@@ -136,7 +144,7 @@ export function DoublesMatchRow({ m, showPlayer }) {
         <span className="player-link" data-playerid={m.y_id} onClick={showPlayer}>{playerById.get(m.y_id)?.name}</span>
       </div>
       <div className="match-ratings">
-        {Math.floor(m.rc.r2_1)}
+        {m.rc ? Math.floor(m.rc.r2_1) : ''}
       </div>
       <div className={`match-rating-change ${change2 < 0 ? 'match-loss' : ''}`}>{change2}</div>
       <div className="match-scores">

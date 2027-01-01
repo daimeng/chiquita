@@ -210,6 +210,7 @@ function App() {
           ['MD', 'WD', 'X'].includes(gender) ? (
             <DoublesTournamentCard
               event_id={openTournament}
+              gender={gender}
               close={() => setOpenTournament(null)}
               showPlayer={showPlayer}
             />
