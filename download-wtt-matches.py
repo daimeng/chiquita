@@ -3,7 +3,7 @@ import pandas as pd
 from playwright.async_api import async_playwright, Playwright, Page, TimeoutError
 import os
 import shutil
-from datetime import datetime
+from datetime import datetime, timezone
 import json
 import random
 import re
@@ -93,26 +93,29 @@ async def get_matches(page: Page, row: Any):
     evt: int = row.EventId
     ittfworld: bool = row.EventTypeId == 95 or 'ITTF World' in str(row.EventName)
     err = None
+    official_result_done = asyncio.Event()
+    intercept_tasks = set()
 
-    def save_match(match, source_type: str):
+    def save_match(match, source_type: str) -> bool:
         match_event_id = match.get('eventId')
         if str(match_event_id) != str(evt):
             logger.info(
                 f"Event {evt}: Skipping match {match.get('documentCode')} from {source_type} "
                 f"(mismatched eventId={match_event_id})"
             )
-            return
+            return False
         if match.get('resultStatus') == 'LIVE':
             logger.info(
                 f"Event {evt}: Skipping LIVE match {match.get('documentCode')} from {source_type}"
             )
-            return
+            return False
         dest_dir = os.path.join('data/wtt_matches', str(match_event_id))
         os.makedirs(dest_dir, exist_ok=True)
         dest_file = os.path.join(dest_dir, f"{match['documentCode']}.json")
         with open(dest_file, 'w', encoding='utf-8') as f:
             json.dump(match, f, ensure_ascii=False, indent=2)
         logger.info(f"Event {evt}: Saved match details (from {source_type}) to {dest_file}")
+        return True
 
     async def intercept(resp):
         nonlocal err
@@ -132,12 +135,20 @@ async def get_matches(page: Page, row: Any):
         elif 'officialresult.json' in resp.url:
             try:
                 data = await resp.json()
-                for match in data:
-                    save_match(match, 'officialresult.json')
+                if isinstance(data, list):
+                    saved_count = sum(1 for match in data if save_match(match, 'officialresult.json'))
+                    if saved_count > 0 or len(data) == 0:
+                        logger.info(f"Event {evt}: officialresult.json processed ({saved_count} matches saved)")
+                        official_result_done.set()
             except Exception as e:
                 logger.error(f"Event {evt}: Error saving match details from officialresult.json: {e}", exc_info=True)
 
-    page.on('response', lambda resp: asyncio.create_task(intercept(resp)))
+    def on_response(resp):
+        task = asyncio.create_task(intercept(resp))
+        intercept_tasks.add(task)
+        task.add_done_callback(intercept_tasks.discard)
+
+    page.on('response', on_response)
 
     url = (
         f'https://worldcupresults.ittf.com/eventInfo?selectedTab=Results&innerselectedTab=Completed&eventId={evt}'
@@ -146,47 +157,53 @@ async def get_matches(page: Page, row: Any):
     )
     logger.info(f"Event {evt}: Navigating to {url}")
     await page.goto(url)
-    btn_selector = asyncio.create_task(page.wait_for_selector('[class="generic_btn"]'))
-    empty_selector = asyncio.create_task(page.wait_for_selector('.fa.fa-info-circle'))
-    first_done, pending = await asyncio.wait(
-        [btn_selector, empty_selector],
-        return_when=asyncio.FIRST_COMPLETED
-    )
-    if pending:
-        second = pending.pop()
-        second.cancel()
 
-    first = first_done.pop()
-    load_btn = await first
-    text = await page.evaluate('(element) => element.textContent', load_btn)
+    if not official_result_done.is_set():
+        official_task = asyncio.create_task(official_result_done.wait())
+        btn_selector = asyncio.create_task(page.wait_for_selector('[class="generic_btn"]', timeout=10000))
+        empty_selector = asyncio.create_task(page.wait_for_selector('.fa.fa-info-circle', timeout=10000))
+        first_done, pending = await asyncio.wait(
+            [official_task, btn_selector, empty_selector],
+            return_when=asyncio.FIRST_COMPLETED
+        )
+        for task in pending:
+            task.cancel()
+        if pending:
+            await asyncio.gather(*pending, return_exceptions=True)
 
-    if text.lower() != 'load more':
-        print(f'Empty Event! {evt}')
-        logger.info(f"Event {evt}: Empty Event (load button text: '{text}')")
-        return
+        if official_task not in first_done and not official_result_done.is_set():
+            first = first_done.pop()
+            load_btn = await first
+            text = await page.evaluate('(element) => element.textContent', load_btn)
 
-    retry = 5 
-    while True:
-        cookies = await page.query_selector('.cc_b_ok')
-        if cookies and await cookies.is_visible():
-            logger.info(f"Event {evt}: Cookie banner visible, clicking accept")
-            await cookies.click()
+            if text.lower() != 'load more':
+                print(f'Empty Event! {evt}')
+                logger.info(f"Event {evt}: Empty Event (load button text: '{text}')")
+                return
 
-        load_btn = await page.query_selector('[class="generic_btn"]:has-text("load more")')
+            retry = 2
+            while not official_result_done.is_set():
+                cookies = await page.query_selector('.cc_b_ok')
+                if cookies and await cookies.is_visible():
+                    logger.info(f"Event {evt}: Cookie banner visible, clicking accept")
+                    await cookies.click()
 
-        if not load_btn:
-            retry -= 1
-            logger.info(f"Event {evt}: 'load more' button not found. Retries remaining: {retry}")
-            if retry < 0:
-                logger.info(f"Event {evt}: Stopped looking for 'load more' button")
-                break
-        else:
-            retry = 5
-            logger.info(f"Event {evt}: Clicking 'load more' button")
-            await load_btn.click()
-        await asyncio.sleep(1)
+                load_btn = await page.query_selector('[class="generic_btn"]:has-text("load more")')
 
-    await asyncio.sleep(2)  # Allow remaining async response intercept tasks to complete
+                if not load_btn:
+                    retry -= 1
+                    logger.info(f"Event {evt}: 'load more' button not found. Retries remaining: {retry}")
+                    if retry < 0:
+                        logger.info(f"Event {evt}: Stopped looking for 'load more' button")
+                        break
+                else:
+                    retry = 2
+                    logger.info(f"Event {evt}: Clicking 'load more' button")
+                    await load_btn.click()
+                await asyncio.sleep(1)
+
+    if intercept_tasks:
+        await asyncio.gather(*list(intercept_tasks), return_exceptions=True)
 
     if err:
         print(err)
@@ -273,8 +290,12 @@ async def process_event(browser, row: Any, max_retries: int = 3):
                 pass
 
 
+END_TIME_BUFFER = pd.Timedelta(hours=24)
+
+
 async def main():
     logger.info("Script started: download-wtt-matches")
+    now_utc = datetime.now(timezone.utc).replace(tzinfo=None)
     async with async_playwright() as playwright:
         browser = await playwright.chromium.launch()
 
@@ -285,8 +306,11 @@ async def main():
             if end_time.time() == datetime.min.time():
                 end_time = end_time + pd.Timedelta(days=1)
 
-            if end_time >= datetime.now():
-                logger.info(f"Event {row.EventId} ({row.EventName}) has not ended yet (EndDateTime: {row.EndDateTime}), skipping download")
+            if end_time + END_TIME_BUFFER >= now_utc:
+                logger.info(
+                    f"Event {row.EventId} ({row.EventName}) has not ended past buffer "
+                    f"(EndDateTime: {row.EndDateTime}, cutoff: {end_time + END_TIME_BUFFER} UTC), skipping download"
+                )
                 continue
 
             print(f'Processing Event {row.EventId}')
