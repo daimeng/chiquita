@@ -58,6 +58,7 @@ export const init = initDB().then(async (db) => {
 				if (player_ratings.get(playerId).rd > CANONICAL_RD) return
 
 				const p = playerById.get(playerId)
+				if (!p) return
 
 				ranks_by_id.set(playerId, gender_count[p.gender])
 				gender_count[p.gender] += 1
