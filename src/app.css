@@ -55,13 +55,13 @@
 }
 
 button {
-  padding: 5px 10px;
+  padding: 7px 12px;
   border: 1px solid var(--border-control);
   border-radius: 6px;
   background-color: var(--bg-elevated);
   color: var(--text-primary);
   font-family: var(--font-mono);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   user-select: none;
@@ -82,13 +82,13 @@ button.active {
 }
 
 select {
-  padding: 5px 8px;
+  padding: 7px 10px;
   border-radius: 6px;
   background-color: var(--bg-elevated);
   color: var(--text-primary);
   border: 1px solid var(--border-control);
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: 14px;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -140,12 +140,22 @@ select option {
 
 .set-event {
   display: flex;
-  min-width: 100px;
-  max-width: 300px;
+  align-items: center;
+  gap: 3px;
+  min-width: 180px;
+  max-width: 440px;
 }
 
 .set-event>select {
-  max-width: 100%;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.set-event>button {
+  flex-shrink: 0;
 }
 
 .event-open {}
@@ -155,7 +165,8 @@ select option {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  white-space: nowrap;
+  font-size: 14px;
   color: var(--text-muted);
 }
 
@@ -197,9 +208,9 @@ select option {
   width: 100%;
   justify-content: space-evenly;
   align-items: center;
-  gap: 8px;
-  min-height: 52px;
-  padding: 6px 12px;
+  gap: 8px 12px;
+  min-height: 60px;
+  padding: 8px 12px;
   flex-wrap: wrap;
   flex-shrink: 0;
   background-color: var(--bg-surface);
@@ -504,11 +515,11 @@ select option {
   position: relative;
   color: var(--neon-pink);
   font-weight: bold;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1;
   border-radius: 50%;
-  height: 28px;
-  width: 28px;
+  height: 32px;
+  width: 32px;
   padding: 0;
   background-color: var(--bg-elevated);
   border: 1px solid rgba(255, 77, 166, 0.5);
