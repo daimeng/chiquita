@@ -1,0 +1,121 @@
+{
+  "id": 16820981,
+  "eventId": "3370",
+  "documentCode": "TTEXDOUBLES-----------SFNL000100----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3370",
+    "documentCode": "TTEXDOUBLES-----------SFNL000100----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Semifinal - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Pavilhao Municipal de Vila Nova de Gaia",
+    "tableNumber": "T02",
+    "tableName": "Table 2",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "100268687",
+        "competitiorName": "MARTINKO Jiri/PETROVOVA Nikita",
+        "competitiorOrg": "CZE",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "120267",
+            "playerName": "MARTINKO Jiri",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "CZE",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "121884",
+            "playerName": "PETROVOVA Nikita",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "CZE",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "9,8,11,9,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "45466",
+        "competitiorName": "ABIODUN Tiago/SANTA Mariana",
+        "competitiorOrg": "POR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "137630",
+            "playerName": "ABIODUN Tiago",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "POR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "145634",
+            "playerName": "SANTA Mariana",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "POR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,11,9,11,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "9-11,8-11,11-9,9-11,0-0",
+    "resultsGameScores": "9-11,8-11,11-9,9-11,0-0",
+    "overallScores": "1-3",
+    "resultOverallScores": "1-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "120267",
+      "serverReceiver": "137630",
+      "serverNext": "120267",
+      "serverCompetitor": "100268687",
+      "receiverNext": "137630"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:30:40",
+      "startDateLocal": "11/07/2026 13:30:00",
+      "startDateUTC": "11/07/2026 13:30:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "215",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-11-07T13:30:00"
+}

@@ -1,0 +1,117 @@
+{
+  "id": 17169257,
+  "eventId": "3255",
+  "documentCode": "TTEXDOUBLES-----------SFNL000200----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3255",
+    "documentCode": "TTEXDOUBLES-----------SFNL000200----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Semifinal - Match 2",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 2,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Kai Tak Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "37282",
+        "competitiorName": "LIN Yun-Ju/CHENG I-Ching",
+        "competitiorOrg": "TPE",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "121582",
+            "playerName": "LIN Yun-Ju",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          },
+          {
+            "playerId": "110797",
+            "playerName": "CHENG I-Ching",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "7,14,11,11,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "36985",
+        "competitiorName": "WONG Chun Ting/DOO Hoi Kem",
+        "competitiorOrg": "HKG",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "112620",
+            "playerName": "WONG Chun Ting",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          },
+          {
+            "playerId": "115543",
+            "playerName": "DOO Hoi Kem",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,12,6,7,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "7-11,14-12,11-6,11-7,0-0",
+    "resultsGameScores": "7-11,14-12,11-6,11-7,0-0",
+    "overallScores": "3-1",
+    "resultOverallScores": "3-1",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "110797",
+      "serverReceiver": "112620",
+      "serverNext": "110797",
+      "serverCompetitor": "37282",
+      "receiverNext": "112620"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:39:22",
+      "startDateLocal": "12/11/2026 19:30:00",
+      "startDateUTC": "12/11/2026 11:30:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "238"
+  },
+  "startDateLocal": "2026-12-11T19:30:00"
+}

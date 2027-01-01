@@ -1,0 +1,121 @@
+{
+  "id": 16869029,
+  "eventId": "3257",
+  "documentCode": "TTEXDOUBLES-----------QFNL000300----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3257",
+    "documentCode": "TTEXDOUBLES-----------QFNL000300----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Quarterfinal - Match 3",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Ata Sporları Merkezi",
+    "tableNumber": "T02",
+    "tableName": "Table 2",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "56634",
+        "competitiorName": "TEODORO Guilherme/TAKAHASHI Giulia",
+        "competitiorOrg": "BRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "123031",
+            "playerName": "TEODORO Guilherme",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "BRA",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "133478",
+            "playerName": "TAKAHASHI Giulia",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "BRA",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,11,2,9,3",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "74061",
+        "competitiorName": "GREEN Connor/HURSEY Anna",
+        "competitiorOrg": "ENG/WAL",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "137863",
+            "playerName": "GREEN Connor",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "ENG",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "131480",
+            "playerName": "HURSEY Anna",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "WAL",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "6,7,11,11,11",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 5,
+    "full_msg": null,
+    "gameScores": "11-6,11-7,2-11,9-11,3-11",
+    "resultsGameScores": "11-6,11-7,2-11,9-11,3-11",
+    "overallScores": "2-3",
+    "resultOverallScores": "2-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "123031",
+      "serverReceiver": "131480",
+      "serverNext": "123031",
+      "serverCompetitor": "56634",
+      "receiverNext": "131480"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:37:28",
+      "startDateLocal": "11/13/2026 10:35:00",
+      "startDateUTC": "11/13/2026 07:35:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "236",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-11-13T10:35:00"
+}

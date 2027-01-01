@@ -1,0 +1,101 @@
+{
+  "id": 17173830,
+  "eventId": "3255",
+  "documentCode": "TTEMSINGLES-----------FNL-000100----------",
+  "messagePayload": null,
+  "subEventType": "Men Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3255",
+    "documentCode": "TTEMSINGLES-----------FNL-000100----------",
+    "subEventName": "Men's Singles",
+    "subEventDescription": "Men's Singles - Final - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 7,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 0,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Kai Tak Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "115641",
+        "competitiorName": "CALDERANO Hugo",
+        "competitiorOrg": "BRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "115641",
+            "playerName": "CALDERANO Hugo",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "9,11,7,11,11,9,11",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "133694",
+        "competitiorName": "TOGAMI Shunsuke",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "133694",
+            "playerName": "TOGAMI Shunsuke",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,8,11,9,5,11,2",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 7,
+    "full_msg": null,
+    "gameScores": "9-11,11-8,7-11,11-9,11-5,9-11,11-2",
+    "resultsGameScores": "9-11,11-8,7-11,11-9,11-5,9-11,11-2",
+    "overallScores": "4-3",
+    "resultOverallScores": "4-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "115641",
+      "serverReceiver": "133694",
+      "serverNext": "115641",
+      "serverCompetitor": "115641",
+      "receiverNext": "133694"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:59:46",
+      "startDateLocal": "12/13/2026 21:00:00",
+      "startDateUTC": "12/13/2026 13:00:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "367"
+  },
+  "startDateLocal": "2026-12-13T21:00:00"
+}

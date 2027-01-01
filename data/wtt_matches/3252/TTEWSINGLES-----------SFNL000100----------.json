@@ -1,0 +1,101 @@
+{
+  "id": 16830106,
+  "eventId": "3252",
+  "documentCode": "TTEWSINGLES-----------SFNL000100----------",
+  "messagePayload": null,
+  "subEventType": "Women Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3252",
+    "documentCode": "TTEWSINGLES-----------SFNL000100----------",
+    "subEventName": "Women's Singles",
+    "subEventDescription": "Women's Singles - Semifinal - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 7,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Süwag Energie Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "133405",
+        "competitiorName": "ODO Satsuki",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "133405",
+            "playerName": "ODO Satsuki",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "6,12,11,11,12,0,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "111066",
+        "competitiorName": "WINTER Sabine",
+        "competitiorOrg": "GER",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "111066",
+            "playerName": "WINTER Sabine",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,10,9,8,10,0,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 5,
+    "full_msg": null,
+    "gameScores": "6-11,12-10,11-9,11-8,12-10,0-0,0-0",
+    "resultsGameScores": "6-11,12-10,11-9,11-8,12-10,0-0,0-0",
+    "overallScores": "4-1",
+    "resultOverallScores": "4-1",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "133405",
+      "serverReceiver": "111066",
+      "serverNext": "133405",
+      "serverCompetitor": "133405",
+      "receiverNext": "111066"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:40:41",
+      "startDateLocal": "11/08/2026 11:45:00",
+      "startDateUTC": "11/08/2026 10:45:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "283"
+  },
+  "startDateLocal": "2026-11-08T11:45:00"
+}

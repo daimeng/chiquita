@@ -1,0 +1,120 @@
+{
+  "id": 16783586,
+  "eventId": "3370",
+  "documentCode": "TTEXDOUBLES-----------RND2000100----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3370",
+    "documentCode": "TTEXDOUBLES-----------RND2000100----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Qualifying Round 2 - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Pavilhao Municipal de Vila Nova de Gaia",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "100263483",
+        "competitiorName": "MA Yeongmin/KIM Gyurin",
+        "competitiorOrg": "KOR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "202356",
+            "playerName": "MA Yeongmin",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "205709",
+            "playerName": "KIM Gyurin",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,5,9,8,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "100195977",
+        "competitiorName": "TAUBER Michael/RIOS Valentina",
+        "competitiorOrg": "ISR/CHI",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "112361",
+            "playerName": "TAUBER Michael",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "ISR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "124506",
+            "playerName": "RIOS Valentina",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "CHI",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "9,11,11,11,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "11-9,5-11,9-11,8-11,0-0",
+    "resultsGameScores": "11-9,5-11,9-11,8-11,0-0",
+    "overallScores": "1-3",
+    "resultOverallScores": "1-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "124506",
+      "serverReceiver": "202356",
+      "serverNext": "124506",
+      "serverCompetitor": "100195977",
+      "receiverNext": "202356"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:27:14",
+      "startDateLocal": "11/05/2026 09:30:00",
+      "startDateUTC": "11/05/2026 09:30:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "221",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0"
+  },
+  "startDateLocal": "2026-11-05T09:30:00"
+}

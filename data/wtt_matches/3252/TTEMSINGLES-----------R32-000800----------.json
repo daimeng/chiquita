@@ -1,0 +1,101 @@
+{
+  "id": 16789740,
+  "eventId": "3252",
+  "documentCode": "TTEMSINGLES-----------R32-000800----------",
+  "messagePayload": null,
+  "subEventType": "Men Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3252",
+    "documentCode": "TTEMSINGLES-----------R32-000800----------",
+    "subEventName": "Men's Singles",
+    "subEventDescription": "Men's Singles - Round of 32 - Match 8",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Süwag Energie Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "119588",
+        "competitiorName": "LIANG Jingkun",
+        "competitiorOrg": "CHN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "119588",
+            "playerName": "LIANG Jingkun",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "11,11,13,11,9",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "115641",
+        "competitiorName": "CALDERANO Hugo",
+        "competitiorOrg": "BRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "115641",
+            "playerName": "CALDERANO Hugo",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "7,13,15,9,11",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 5,
+    "full_msg": null,
+    "gameScores": "11-7,11-13,13-15,11-9,9-11",
+    "resultsGameScores": "11-7,11-13,13-15,11-9,9-11",
+    "overallScores": "2-3",
+    "resultOverallScores": "2-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "115641",
+      "serverReceiver": "119588",
+      "serverNext": "115641",
+      "serverCompetitor": "115641",
+      "receiverNext": "119588"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:52:26",
+      "startDateLocal": "11/05/2026 14:10:00",
+      "startDateUTC": "11/05/2026 13:10:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "324"
+  },
+  "startDateLocal": "2026-11-05T14:10:00"
+}

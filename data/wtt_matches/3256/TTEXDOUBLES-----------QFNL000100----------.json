@@ -1,0 +1,121 @@
+{
+  "id": 16930265,
+  "eventId": "3256",
+  "documentCode": "TTEXDOUBLES-----------QFNL000100----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3256",
+    "documentCode": "TTEXDOUBLES-----------QFNL000100----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Quarterfinal - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Sultan Qaboos Sport Complex",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "41233",
+        "competitiorName": "ROBLES Alvaro/XIAO Maria",
+        "competitiorOrg": "ESP",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "111050",
+            "playerName": "ROBLES Alvaro",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "ESP",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "111072",
+            "playerName": "XIAO Maria",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "ESP",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,6,11,11,9",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "100269021",
+        "competitiorName": "DORR Esteban/YUAN Jia Nan",
+        "competitiorOrg": "FRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "133652",
+            "playerName": "DORR Esteban",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "FRA",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "137894",
+            "playerName": "YUAN Jia Nan",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "FRA",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "4,11,6,13,11",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 5,
+    "full_msg": null,
+    "gameScores": "11-4,6-11,11-6,11-13,9-11",
+    "resultsGameScores": "11-4,6-11,11-6,11-13,9-11",
+    "overallScores": "2-3",
+    "resultOverallScores": "2-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "111072",
+      "serverReceiver": "137894",
+      "serverNext": "111072",
+      "serverCompetitor": "41233",
+      "receiverNext": "137894"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:38:39",
+      "startDateLocal": "11/19/2026 14:30:00",
+      "startDateUTC": "11/19/2026 10:30:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "266",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-11-19T14:30:00"
+}

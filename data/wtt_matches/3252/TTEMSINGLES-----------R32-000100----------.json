@@ -1,0 +1,101 @@
+{
+  "id": 16762381,
+  "eventId": "3252",
+  "documentCode": "TTEMSINGLES-----------R32-000100----------",
+  "messagePayload": null,
+  "subEventType": "Men Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3252",
+    "documentCode": "TTEMSINGLES-----------R32-000100----------",
+    "subEventName": "Men's Singles",
+    "subEventDescription": "Men's Singles - Round of 32 - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Süwag Energie Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "135996",
+        "competitiorName": "MATSUSHIMA Sora",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "135996",
+            "playerName": "MATSUSHIMA Sora",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "11,11,11,0,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "115396",
+        "competitiorName": "GERALDO Joao",
+        "competitiorOrg": "POR",
+        "compCardY": "1",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "115396",
+            "playerName": "GERALDO Joao",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "6,8,7,0,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 3,
+    "full_msg": null,
+    "gameScores": "11-6,11-8,11-7,0-0,0-0",
+    "resultsGameScores": "11-6,11-8,11-7,0-0,0-0",
+    "overallScores": "3-0",
+    "resultOverallScores": "3-0",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "115396",
+      "serverReceiver": "135996",
+      "serverNext": "115396",
+      "serverCompetitor": "115396",
+      "receiverNext": "135996"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:16:32",
+      "startDateLocal": "11/03/2026 19:40:00",
+      "startDateUTC": "11/03/2026 18:40:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "155"
+  },
+  "startDateLocal": "2026-11-03T19:40:00"
+}

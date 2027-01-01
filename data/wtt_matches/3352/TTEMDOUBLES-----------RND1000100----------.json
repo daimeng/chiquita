@@ -1,0 +1,111 @@
+{
+  "eventId": "3352",
+  "documentCode": "TTEMDOUBLES-----------RND1000100----------",
+  "subEventName": "Men's Doubles",
+  "subEventDescription": "Men's Doubles - Qualifying Round 1 - Match 1",
+  "matchConfig": {
+    "bestOfXGames": 5,
+    "maxPointsPerGame": 11,
+    "advantagePerGame": 2,
+    "suddenDeathPoint": 99,
+    "maxChallengesPerCompetitor": 99,
+    "yellowCard": true,
+    "yellowRed1": true,
+    "yellowRed2": true,
+    "ttrReview": false
+  },
+  "venueName": "Deutsches Tischtennis- Zentrum",
+  "tableNumber": "T01",
+  "tableName": "Table 1",
+  "competitiors": [
+    {
+      "competitorType": "H",
+      "competitiorId": "100105637",
+      "competitiorName": "VAN DESSEL Mael/SCHOLTES Tom",
+      "competitiorOrg": "LUX",
+      "compCardY": "0",
+      "compCardYR1": "0",
+      "compCardYR2": "0",
+      "compTimeout": "1",
+      "compMedicalTimeout": "",
+      "players": [
+        {
+          "playerId": "136399",
+          "playerName": "VAN DESSEL Mael",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "LUX",
+          "playerPosition": 1
+        },
+        {
+          "playerId": "136158",
+          "playerName": "SCHOLTES Tom",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "LUX",
+          "playerPosition": 2
+        }
+      ],
+      "scores": "3,6,12,7,0",
+      "irm": null
+    },
+    {
+      "competitorType": "A",
+      "competitiorId": "100269037",
+      "competitiorName": "AIDA Satoshi/GIONIS Panagiotis",
+      "competitiorOrg": "JPN/GRE",
+      "compCardY": "0",
+      "compCardYR1": "0",
+      "compCardYR2": "0",
+      "compTimeout": "0",
+      "compMedicalTimeout": "",
+      "players": [
+        {
+          "playerId": "132632",
+          "playerName": "AIDA Satoshi",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "JPN",
+          "playerPosition": 1
+        },
+        {
+          "playerId": "103107",
+          "playerName": "GIONIS Panagiotis",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "GRE",
+          "playerPosition": 2
+        }
+      ],
+      "scores": "11,11,10,11,0",
+      "irm": null
+    }
+  ],
+  "currentGameNumber": 4,
+  "full_msg": null,
+  "gameScores": "3-11,6-11,12-10,7-11,0-0",
+  "resultsGameScores": "3-11,6-11,12-10,7-11,0-0",
+  "overallScores": "1-3",
+  "resultOverallScores": "1-3",
+  "resultStatus": "OFFICIAL",
+  "action": {
+    "actionType": "OF",
+    "serverPlayer": "136399",
+    "serverReceiver": "132632",
+    "serverNext": "136399",
+    "serverCompetitor": "100105637",
+    "receiverNext": "132632"
+  },
+  "resultSet": null,
+  "matchDateTime": {
+    "duration": "00:26:40",
+    "startDateLocal": "11/23/2026 15:00:00",
+    "startDateUTC": "11/23/2026 14:00:00"
+  },
+  "teamParentData": null,
+  "playByPlaySequenceNumber": "203",
+  "teamMatchNo": "0",
+  "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+  "teamMatchScoresSummary": "0",
+  "matchStartTimeUTC": null
+}

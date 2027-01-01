@@ -1,0 +1,117 @@
+{
+  "id": 17171942,
+  "eventId": "3255",
+  "documentCode": "TTEXDOUBLES-----------FNL-000100----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3255",
+    "documentCode": "TTEXDOUBLES-----------FNL-000100----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Final - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 2,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Kai Tak Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "37085",
+        "competitiorName": "WANG Chuqin/SUN Yingsha",
+        "competitiorOrg": "CHN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "121558",
+            "playerName": "WANG Chuqin",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          },
+          {
+            "playerId": "131163",
+            "playerName": "SUN Yingsha",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "9,11,11,11,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "37282",
+        "competitiorName": "LIN Yun-Ju/CHENG I-Ching",
+        "competitiorOrg": "TPE",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "121582",
+            "playerName": "LIN Yun-Ju",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          },
+          {
+            "playerId": "110797",
+            "playerName": "CHENG I-Ching",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,7,5,8,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "9-11,11-7,11-5,11-8,0-0",
+    "resultsGameScores": "9-11,11-7,11-5,11-8,0-0",
+    "overallScores": "3-1",
+    "resultOverallScores": "3-1",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "121558",
+      "serverReceiver": "121582",
+      "serverNext": "121558",
+      "serverCompetitor": "37085",
+      "receiverNext": "121582"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:35:56",
+      "startDateLocal": "12/12/2026 20:20:00",
+      "startDateUTC": "12/12/2026 12:20:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "214"
+  },
+  "startDateLocal": "2026-12-12T20:20:00"
+}

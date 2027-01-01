@@ -1,0 +1,95 @@
+{
+  "eventId": "3352",
+  "documentCode": "TTEMSINGLES-----------GP04000300----------",
+  "subEventName": "Men's Singles",
+  "subEventDescription": "Men's Singles - Group 4 - Match 3",
+  "matchConfig": {
+    "bestOfXGames": 5,
+    "maxPointsPerGame": 11,
+    "advantagePerGame": 2,
+    "suddenDeathPoint": 99,
+    "maxChallengesPerCompetitor": 99,
+    "yellowCard": true,
+    "yellowRed1": true,
+    "yellowRed2": true,
+    "tTRReview": false
+  },
+  "venueName": "Deutsches Tischtennis- Zentrum",
+  "tableNumber": "T01",
+  "tableName": "Table 1",
+  "competitiors": [
+    {
+      "competitorType": "H",
+      "competitiorId": "135066",
+      "competitiorName": "VOS Eusebio",
+      "competitiorOrg": "CHI",
+      "compCardY": "0",
+      "compCardYR1": "0",
+      "compCardYR2": "0",
+      "compTimeout": "1",
+      "compMedicalTimeout": "",
+      "players": [
+        {
+          "playerId": "135066",
+          "playerName": "VOS Eusebio",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "CHI",
+          "playerPosition": 1
+        }
+      ],
+      "scores": "13,7,11,4,0",
+      "irm": null
+    },
+    {
+      "competitorType": "A",
+      "competitiorId": "200415",
+      "competitiorName": "BEDOYA Sebastian",
+      "competitiorOrg": "COL",
+      "compCardY": "0",
+      "compCardYR1": "0",
+      "compCardYR2": "0",
+      "compTimeout": "0",
+      "compMedicalTimeout": "",
+      "players": [
+        {
+          "playerId": "200415",
+          "playerName": "BEDOYA Sebastian",
+          "playerGivenName": null,
+          "playerFamilyName": null,
+          "playerOrgCode": "COL",
+          "playerPosition": 2
+        }
+      ],
+      "scores": "15,11,7,11,0",
+      "irm": null
+    }
+  ],
+  "currentGameNumber": 4,
+  "full_msg": null,
+  "gameScores": "13-15,7-11,11-7,4-11,0-0",
+  "resultsGameScores": "13-15,7-11,11-7,4-11,0-0",
+  "overallScores": "1-3",
+  "resultOverallScores": "1-3",
+  "resultStatus": "OFFICIAL",
+  "action": {
+    "actionType": "OF",
+    "serverPlayer": "135066",
+    "serverReceiver": "200415",
+    "serverNext": "135066",
+    "serverCompetitor": "135066",
+    "receiverNext": "200415"
+  },
+  "resultSet": null,
+  "matchDateTime": {
+    "duration": "00:34:42",
+    "startDateLocal": "11/23/2026 18:30:00",
+    "startDateUTC": "11/23/2026 17:30:00"
+  },
+  "teamParentData": null,
+  "playByPlaySequenceNumber": "228",
+  "teamMatchNo": "0",
+  "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+  "teamMatchScoresSummary": "0",
+  "matchStartTimeUTC": null
+}

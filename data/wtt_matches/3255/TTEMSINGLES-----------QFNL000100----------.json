@@ -1,0 +1,101 @@
+{
+  "id": 17171204,
+  "eventId": "3255",
+  "documentCode": "TTEMSINGLES-----------QFNL000100----------",
+  "messagePayload": null,
+  "subEventType": "Men Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3255",
+    "documentCode": "TTEMSINGLES-----------QFNL000100----------",
+    "subEventName": "Men's Singles",
+    "subEventDescription": "Men's Singles - Quarterfinal - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 7,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 2,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Kai Tak Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "135996",
+        "competitiorName": "MATSUSHIMA Sora",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "135996",
+            "playerName": "MATSUSHIMA Sora",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "8,4,10,2,0,0,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "115641",
+        "competitiorName": "CALDERANO Hugo",
+        "competitiorOrg": "BRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "115641",
+            "playerName": "CALDERANO Hugo",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,11,12,11,0,0,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "8-11,4-11,10-12,2-11,0-0,0-0,0-0",
+    "resultsGameScores": "8-11,4-11,10-12,2-11,0-0,0-0,0-0",
+    "overallScores": "0-4",
+    "resultOverallScores": "0-4",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "115641",
+      "serverReceiver": "135996",
+      "serverNext": "115641",
+      "serverCompetitor": "115641",
+      "receiverNext": "135996"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:25:51",
+      "startDateLocal": "12/12/2026 18:00:00",
+      "startDateUTC": "12/12/2026 10:00:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "210"
+  },
+  "startDateLocal": "2026-12-12T18:00:00"
+}

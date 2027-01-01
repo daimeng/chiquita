@@ -1,0 +1,121 @@
+{
+  "id": 16874560,
+  "eventId": "3257",
+  "documentCode": "TTEXDOUBLES-----------SFNL000200----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3257",
+    "documentCode": "TTEXDOUBLES-----------SFNL000200----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Semifinal - Match 2",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Ata Sporları Merkezi",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "74061",
+        "competitiorName": "GREEN Connor/HURSEY Anna",
+        "competitiorOrg": "ENG/WAL",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "137863",
+            "playerName": "GREEN Connor",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "ENG",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "131480",
+            "playerName": "HURSEY Anna",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "WAL",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "7,13,11,15,11",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "100268883",
+        "competitiorName": "LIM Yunoh/JOO Cheonhui",
+        "competitiorOrg": "KOR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "145304",
+            "playerName": "LIM Yunoh",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "200413",
+            "playerName": "JOO Cheonhui",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,11,3,17,5",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 5,
+    "full_msg": null,
+    "gameScores": "7-11,13-11,11-3,15-17,11-5",
+    "resultsGameScores": "7-11,13-11,11-3,15-17,11-5",
+    "overallScores": "3-2",
+    "resultOverallScores": "3-2",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "200413",
+      "serverReceiver": "137863",
+      "serverNext": "200413",
+      "serverCompetitor": "100268883",
+      "receiverNext": "137863"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:51:14",
+      "startDateLocal": "11/13/2026 20:45:00",
+      "startDateUTC": "11/13/2026 17:45:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "335",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-11-13T20:45:00"
+}

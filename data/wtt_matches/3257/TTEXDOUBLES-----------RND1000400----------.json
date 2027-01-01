@@ -1,0 +1,121 @@
+{
+  "id": 16847003,
+  "eventId": "3257",
+  "documentCode": "TTEXDOUBLES-----------RND1000400----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3257",
+    "documentCode": "TTEXDOUBLES-----------RND1000400----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Qualifying Round 1 - Match 4",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Ata Sporları Merkezi",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "100268883",
+        "competitiorName": "LIM Yunoh/JOO Cheonhui",
+        "competitiorOrg": "KOR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "145304",
+            "playerName": "LIM Yunoh",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "200413",
+            "playerName": "JOO Cheonhui",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,12,11,0,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "37144",
+        "competitiorName": "GUNDUZ Ibrahim/ALTINKAYA Sibel",
+        "competitiorOrg": "TUR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "120168",
+            "playerName": "GUNDUZ Ibrahim",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "TUR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "112944",
+            "playerName": "ALTINKAYA Sibel",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "TUR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "4,10,7,0,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 3,
+    "full_msg": null,
+    "gameScores": "11-4,12-10,11-7,0-0,0-0",
+    "resultsGameScores": "11-4,12-10,11-7,0-0,0-0",
+    "overallScores": "3-0",
+    "resultOverallScores": "3-0",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "200413",
+      "serverReceiver": "120168",
+      "serverNext": "200413",
+      "serverCompetitor": "100268883",
+      "receiverNext": "120168"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:24:51",
+      "startDateLocal": "11/11/2026 10:00:00",
+      "startDateUTC": "11/11/2026 07:00:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "165",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-11-11T10:00:00"
+}

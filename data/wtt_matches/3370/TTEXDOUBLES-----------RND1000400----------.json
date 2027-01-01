@@ -1,0 +1,120 @@
+{
+  "id": 16764571,
+  "eventId": "3370",
+  "documentCode": "TTEXDOUBLES-----------RND1000400----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3370",
+    "documentCode": "TTEXDOUBLES-----------RND1000400----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Qualifying Round 1 - Match 4",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Pavilhao Municipal de Vila Nova de Gaia",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "100263499",
+        "competitiorName": "ITO Raphael/MIYABARA Sabrina",
+        "competitiorOrg": "BRA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "207124",
+            "playerName": "ITO Raphael",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "BRA",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "146023",
+            "playerName": "MIYABARA Sabrina",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "BRA",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "5,3,6,0,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "100178184",
+        "competitiorName": "LAINE Clement/PINTO Matilde",
+        "competitiorOrg": "POR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "203958",
+            "playerName": "LAINE Clement",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "POR",
+            "playerPosition": 1
+          },
+          {
+            "playerId": "135660",
+            "playerName": "PINTO Matilde",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "POR",
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,11,11,0,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 3,
+    "full_msg": null,
+    "gameScores": "5-11,3-11,6-11,0-0,0-0",
+    "resultsGameScores": "5-11,3-11,6-11,0-0,0-0",
+    "overallScores": "0-3",
+    "resultOverallScores": "0-3",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "135660",
+      "serverReceiver": "146023",
+      "serverNext": "135660",
+      "serverCompetitor": "100178184",
+      "receiverNext": "146023"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:16:29",
+      "startDateLocal": "11/04/2026 09:00:00",
+      "startDateUTC": "11/04/2026 09:00:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "132",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0"
+  },
+  "startDateLocal": "2026-11-04T09:00:00"
+}

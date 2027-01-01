@@ -1,0 +1,133 @@
+{
+  "id": 17136119,
+  "eventId": "3269",
+  "documentCode": "TTEXDOUBLES-----------FNL-000100----------",
+  "messagePayload": null,
+  "subEventType": "Mixed Doubles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3269",
+    "documentCode": "TTEXDOUBLES-----------FNL-000100----------",
+    "subEventName": "Mixed Doubles",
+    "subEventDescription": "Mixed Doubles - Final - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 5,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Centrum Szkolenia PZTS",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "45121",
+        "competitiorName": "URSU Vladislav/CHIRIACOVA Alexandra",
+        "competitiorOrg": "MDA",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "0",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "122320",
+            "playerName": "URSU Vladislav",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "MDA",
+            "playerPosition": 1,
+            "cardY": 0,
+            "cardYR1": 0,
+            "cardYR2": 0
+          },
+          {
+            "playerId": "146263",
+            "playerName": "CHIRIACOVA Alexandra",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "MDA",
+            "playerPosition": 2,
+            "cardY": 0,
+            "cardYR1": 0,
+            "cardYR2": 0
+          }
+        ],
+        "scores": "11,6,11,11,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "100269082",
+        "competitiorName": "JANG Hanjae/KIM Seongjin",
+        "competitiorOrg": "KOR",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "132804",
+            "playerName": "JANG Hanjae",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 1,
+            "cardY": 0,
+            "cardYR1": 0,
+            "cardYR2": 0
+          },
+          {
+            "playerId": "135370",
+            "playerName": "KIM Seongjin",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": "KOR",
+            "playerPosition": 2,
+            "cardY": 0,
+            "cardYR1": 0,
+            "cardYR2": 0
+          }
+        ],
+        "scores": "2,11,8,8,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 4,
+    "full_msg": null,
+    "gameScores": "11-2,6-11,11-8,11-8,0-0",
+    "resultsGameScores": "11-2,6-11,11-8,11-8,0-0",
+    "overallScores": "3-1",
+    "resultOverallScores": "3-1",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "135370",
+      "serverReceiver": "146263",
+      "serverNext": "135370",
+      "serverCompetitor": "100269082",
+      "receiverNext": "146263"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "00:24:06",
+      "startDateLocal": "12/02/2026 12:20:00",
+      "startDateUTC": "12/02/2026 12:20:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "193",
+    "teamMatchNo": "0",
+    "teamMatchScores": "0-0,0-0,0-0,0-0,0-0",
+    "teamMatchScoresSummary": "0",
+    "matchStartTimeUTC": null
+  },
+  "startDateLocal": "2026-12-02T12:20:00"
+}

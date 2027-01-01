@@ -1,0 +1,101 @@
+{
+  "id": 17171554,
+  "eventId": "3255",
+  "documentCode": "TTEWSINGLES-----------QFNL000100----------",
+  "messagePayload": null,
+  "subEventType": "Women Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3255",
+    "documentCode": "TTEWSINGLES-----------QFNL000100----------",
+    "subEventName": "Women's Singles",
+    "subEventDescription": "Women's Singles - Quarterfinal - Match 1",
+    "matchConfig": {
+      "bestOfXGames": 7,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 2,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Kai Tak Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "123672",
+        "competitiorName": "HAYATA Hina",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "123672",
+            "playerName": "HAYATA Hina",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "12,14,5,12,1,11,0",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "124110",
+        "competitiorName": "WANG Yidi",
+        "competitiorOrg": "CHN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "124110",
+            "playerName": "WANG Yidi",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "10,12,11,14,11,13,0",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 6,
+    "full_msg": null,
+    "gameScores": "12-10,14-12,5-11,12-14,1-11,11-13,0-0",
+    "resultsGameScores": "12-10,14-12,5-11,12-14,1-11,11-13,0-0",
+    "overallScores": "2-4",
+    "resultOverallScores": "2-4",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "123672",
+      "serverReceiver": "124110",
+      "serverNext": "123672",
+      "serverCompetitor": "123672",
+      "receiverNext": "124110"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "01:09:11",
+      "startDateLocal": "12/12/2026 18:50:00",
+      "startDateUTC": "12/12/2026 10:50:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "389"
+  },
+  "startDateLocal": "2026-12-12T18:50:00"
+}

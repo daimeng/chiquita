@@ -1,0 +1,101 @@
+{
+  "id": 16831043,
+  "eventId": "3252",
+  "documentCode": "TTEMSINGLES-----------SFNL000200----------",
+  "messagePayload": null,
+  "subEventType": "Men Singles",
+  "fullResults": "OFFICIAL",
+  "extended_info": null,
+  "match_card": {
+    "eventId": "3252",
+    "documentCode": "TTEMSINGLES-----------SFNL000200----------",
+    "subEventName": "Men's Singles",
+    "subEventDescription": "Men's Singles - Semifinal - Match 2",
+    "matchConfig": {
+      "bestOfXGames": 7,
+      "maxPointsPerGame": 11,
+      "advantagePerGame": 2,
+      "suddenDeathPoint": 99,
+      "maxChallengesPerCompetitor": 99,
+      "yellowCard": true,
+      "yellowRed1": true,
+      "yellowRed2": true,
+      "tTRReview": false
+    },
+    "venueName": "Süwag Energie Arena",
+    "tableNumber": "T01",
+    "tableName": "Table 1",
+    "competitiors": [
+      {
+        "competitorType": "H",
+        "competitiorId": "121582",
+        "competitiorName": "LIN Yun-Ju",
+        "competitiorOrg": "TPE",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "121582",
+            "playerName": "LIN Yun-Ju",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 1
+          }
+        ],
+        "scores": "9,10,11,11,6,11,8",
+        "irm": null
+      },
+      {
+        "competitorType": "A",
+        "competitiorId": "123980",
+        "competitiorName": "HARIMOTO Tomokazu",
+        "competitiorOrg": "JPN",
+        "compCardY": "0",
+        "compCardYR1": "0",
+        "compCardYR2": "0",
+        "compTimeout": "1",
+        "compMedicalTimeout": "",
+        "players": [
+          {
+            "playerId": "123980",
+            "playerName": "HARIMOTO Tomokazu",
+            "playerGivenName": null,
+            "playerFamilyName": null,
+            "playerOrgCode": null,
+            "playerPosition": 2
+          }
+        ],
+        "scores": "11,12,8,7,11,9,11",
+        "irm": null
+      }
+    ],
+    "currentGameNumber": 7,
+    "full_msg": null,
+    "gameScores": "9-11,10-12,11-8,11-7,6-11,11-9,8-11",
+    "resultsGameScores": "9-11,10-12,11-8,11-7,6-11,11-9,8-11",
+    "overallScores": "3-4",
+    "resultOverallScores": "3-4",
+    "resultStatus": "OFFICIAL",
+    "action": {
+      "actionType": "OF",
+      "serverPlayer": "121582",
+      "serverReceiver": "123980",
+      "serverNext": "121582",
+      "serverCompetitor": "121582",
+      "receiverNext": "123980"
+    },
+    "resultSet": null,
+    "matchDateTime": {
+      "duration": "01:02:19",
+      "startDateLocal": "11/08/2026 12:30:00",
+      "startDateUTC": "11/08/2026 11:30:00"
+    },
+    "teamParentData": null,
+    "playByPlaySequenceNumber": "386"
+  },
+  "startDateLocal": "2026-11-08T12:30:00"
+}
