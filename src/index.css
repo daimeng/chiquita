@@ -1,3 +1,26 @@
+:root {
+  --bg-base: #14161c;
+  --bg-surface: #222630;
+  --bg-elevated: #2c313f;
+  --bg-row-alt: #1b1e27;
+  --bg-hover: rgba(46, 232, 245, 0.1);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-control: #464d63;
+  --accent: #e056fd;
+  --accent-soft: rgba(224, 86, 253, 0.2);
+  --accent-text: #f3b8ff;
+  --neon-cyan: #2ee8f5;
+  --neon-cyan-soft: rgba(46, 232, 245, 0.18);
+  --neon-pink: #ff5ca8;
+  --neon-mint: #39f5a5;
+  --neon-coral: #ff6b8b;
+  --text-primary: #ffffff;
+  --text-muted: #9ca5b8;
+  --font-display: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -9,16 +32,15 @@ html, body, #root {
 
 body {
   margin: 0;
-  font-family: "Ubuntu Mono", monospace;
+  font-family: var(--font-sans);
   font-weight: 400;
   font-style: normal;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #222;
-  color: #eee;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: var(--font-mono);
 }
