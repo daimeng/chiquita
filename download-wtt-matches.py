@@ -95,7 +95,19 @@ async def get_matches(page: Page, row: Any):
     err = None
 
     def save_match(match, source_type: str):
-        dest_dir = os.path.join('data/wtt_matches', str(match['eventId']))
+        match_event_id = match.get('eventId')
+        if str(match_event_id) != str(evt):
+            logger.info(
+                f"Event {evt}: Skipping match {match.get('documentCode')} from {source_type} "
+                f"(mismatched eventId={match_event_id})"
+            )
+            return
+        if match.get('resultStatus') == 'LIVE':
+            logger.info(
+                f"Event {evt}: Skipping LIVE match {match.get('documentCode')} from {source_type}"
+            )
+            return
+        dest_dir = os.path.join('data/wtt_matches', str(match_event_id))
         os.makedirs(dest_dir, exist_ok=True)
         dest_file = os.path.join(dest_dir, f"{match['documentCode']}.json")
         with open(dest_file, 'w', encoding='utf-8') as f:
