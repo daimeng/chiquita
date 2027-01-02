@@ -3,21 +3,57 @@
 
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="" />
-  <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-  <link rel="manifest" href="/manifest.json" />
+  <title>Chiquita — WTT &amp; ITTF Table Tennis World Rankings, Elo &amp; Glicko-2 Ratings</title>
+  <meta name="description"
+    content="Elo and Glicko-2 table tennis world rankings for WTT and ITTF tournaments (Grand Smash, Champions, Contender, Feeder, World Cup). Explore Men's &amp; Women's Singles, Doubles, Mixed Doubles, historical rating timelines, and head-to-head records." />
+  <meta name="keywords"
+    content="table tennis world rankings, table tennis ratings, table tennis elo, WTT rankings, ITTF rankings, Glicko-2 table tennis, WTT Grand Smash, WTT Champions, WTT Contender, WTT results, ping pong rankings, table tennis head to head, mixed doubles rankings" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#14161c" />
+  <link rel="canonical" href="https://daimeng.github.io/chiquita/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Chiquita Table Tennis Ratings" />
+  <meta property="og:url" content="https://daimeng.github.io/chiquita/" />
+  <meta property="og:title" content="Chiquita — WTT &amp; ITTF Table Tennis World Rankings &amp; Elo Ratings" />
+  <meta property="og:description"
+    content="Elo and Glicko-2 ratings for international WTT &amp; ITTF table tennis across Singles, Doubles, and Mixed Doubles — with tournament timelines, rating graphs, and head-to-head stats." />
+  <meta property="og:image" content="https://daimeng.github.io/chiquita/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Chiquita WTT &amp; ITTF Table Tennis Elo &amp; Glicko-2 Rankings Leaderboard" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chiquita — WTT &amp; ITTF Table Tennis World Rankings &amp; Elo Ratings" />
+  <meta name="twitter:description"
+    content="Elo and Glicko-2 ratings for international WTT &amp; ITTF table tennis across Singles, Doubles, and Mixed Doubles, with historical timelines and head-to-head records." />
+  <meta name="twitter:image" content="https://daimeng.github.io/chiquita/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="manifest" href="./manifest.json" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400&display=swap"
-    rel="stylesheet">
-  <title>Bonano</title>
+    rel="stylesheet" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Chiquita Table Tennis Ratings",
+      "url": "https://daimeng.github.io/chiquita/",
+      "description": "Elo and Glicko-2 table tennis ratings and rankings calculated from WTT and ITTF international tournament match results across Men's Singles, Women's Singles, Men's Doubles, Women's Doubles, and Mixed Doubles.",
+      "applicationCategory": "SportsApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "en"
+    }
+  </script>
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-LB0XCRJ4YK"></script>
   <script>
@@ -30,7 +66,15 @@
 </head>
 
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <noscript>
+    <h1>Chiquita — WTT &amp; ITTF Table Tennis Elo &amp; Glicko-2 Ratings</h1>
+    <p>
+      Interactive Elo and Glicko-2 ratings for international WTT and ITTF table tennis players across
+      Men's Singles, Women's Singles, Men's Doubles, Women's Doubles, and Mixed Doubles, including
+      tournament results, historical rating progressions, and head-to-head match records. Please enable
+      JavaScript to view the interactive rankings.
+    </p>
+  </noscript>
   <div id="root"></div>
   <script type="module" src="/src/index.jsx"></script>
 </body>

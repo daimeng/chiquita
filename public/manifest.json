@@ -1,15 +1,16 @@
 {
   "short_name": "Chiquita",
-  "name": "Chiquita",
+  "name": "Chiquita — Table Tennis Elo & Glicko-2 Ratings",
+  "description": "Elo and Glicko-2 ratings for international WTT and ITTF table tennis across Singles, Doubles, and Mixed Doubles.",
   "icons": [
     {
       "src": "favicon.svg",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/svg"
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#14161c",
+  "background_color": "#14161c"
 }
