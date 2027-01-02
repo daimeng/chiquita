@@ -96,7 +96,7 @@ function App() {
   return (
     <>
       <div className="app">
-        <h1 className="sr-only">Chiquita — WTT &amp; ITTF Table Tennis World Rankings, Elo &amp; Glicko-2 Ratings</h1>
+        <h1 className="sr-only">Chiquita — Table Tennis Elo &amp; Glicko Rankings (WTT / ITTF)</h1>
         <div className="rating_controls">
           <div>
             <button className={gender === 'M' ? 'active' : ''} onClick={() => setGender('M')}>M</button>
